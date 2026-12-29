@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24..48,400..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#eeefff", "on-surface": "#131b2e", "on-tertiary": "#ffffff", "surface-container": "#eaedff", "on-error-container": "#93000a", "on-secondary-fixed": "#002113", "on-primary-fixed": "#00174b", "on-primary": "#ffffff", "error": "#ba1a1a", "on-error": "#ffffff", "primary-fixed": "#dbe1ff", "secondary-fixed": "#6ffbbe", "secondary-container": "#6cf8bb", "primary-container": "#2563eb", "tertiary-container": "#996100", "surface-container-lowest": "#ffffff", "inverse-surface": "#283044", "on-background": "#131b2e", "outline-variant": "#c3c6d7", "error-container": "#ffdad6", "tertiary-fixed-dim": "#ffb95f", "on-primary-fixed-variant": "#003ea8", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#005236", "surface-dim": "#d2d9f4", "outline": "#737686", "on-secondary-container": "#00714d", "secondary": "#006c49", "on-tertiary-container": "#ffeedd", "primary": "#004ac6", "primary-fixed-dim": "#b4c5ff", "surface-variant": "#dae2fd", "surface-container-high": "#e2e7ff", "inverse-on-surface": "#eef0ff", "surface-container-highest": "#dae2fd", "inverse-primary": "#b4c5ff", "background": "#faf8ff", "surface": "#faf8ff", "secondary-fixed-dim": "#4edea3", "on-tertiary-fixed-variant": "#653e00", "tertiary-fixed": "#ffddb8", "tertiary": "#784b00", "on-tertiary-fixed": "#2a1700", "surface-bright": "#faf8ff", "surface-tint": "#0053db", "on-surface-variant": "#434655", "surface-container-low": "#f2f3ff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "gutter": "1rem", "space-sm": "0.75rem", "space-md": "1.25rem", "space-xl": "2.5rem", "margin": "1.25rem", "gutter-tablet": "1.5rem", "space-xs": "0.375rem", "space-lg": "1.75rem", "margin-tablet": "2rem" }, fontFamily: { "headline-md": ["Lexend"], "body-lg": ["Lexend"], "headline-lg-mobile": ["Lexend"], "display-phoneme": ["Lexend"], "label-lg": ["Lexend"], "body-xl": ["Lexend"], "headline-lg": ["Lexend"], "label-md": ["Lexend"] }, fontSize: { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "display-phoneme": ["56px", { "lineHeight": "64px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-xl": ["20px", { "lineHeight": "30px", "letterSpacing": "0.015em", "fontWeight": "500" }], "headline-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "label-md": ["16px", { "lineHeight": "22px", "fontWeight": "500" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-lg text-body-lg text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><img alt="Clé de Lecture Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBprrJI_N_UUsZpoOvF-I_QpHCtctSutlcNunNXQFMbc81_E-0VM4R1tF0ncW7CyqmyXE_J3rOB-OIZDrFqf9Hy7DmU7SJXC337LroilrkvQDCsC37fjazWuvPbPuZISluJk7FsaHL1C5A-rM05Ihl5cwzLHfec3sTO6GI78twLzMZmWDT-QLNGyrvNzAa5oMpa2a2ZQfu2A-zjWja-NOGdqN2JWEhRoBOJi0dKMUfmEPsN0lKReLREhw"/><div class="flex flex-col"><span class="font-headline-md text-label-lg font-bold text-primary leading-tight tracking-tight">Clé de Lecture</span><span class="font-label-md text-label-md text-on-surface-variant font-medium">Parler</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Aide Vocale" class="flex items-center gap-1.5 h-12 px-3.5 rounded-full bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8] active:translate-y-0.5 active:shadow-[0_2px_0_#003ea8] transition-all focus:outline-none" type="button"><span class="material-symbols-outlined text-[24px] animate-pulse">volume_up</span><span class="font-label-md text-label-md font-bold hidden xs:inline">Aide</span></button><div class="flex items-center gap-1 h-12 px-3 rounded-full bg-surface-container-high text-tertiary shadow-[0_3px_0_#d2d9f4]"><span class="material-symbols-outlined text-[22px] text-tertiary-container fill-1">star</span><span class="font-label-lg text-label-lg font-bold text-on-surface">12</span></div><button aria-label="Profil Utilisateur" class="w-12 h-12 rounded-full p-0.5 flex items-center justify-center bg-surface-container hover:bg-surface-variant transition-colors" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-fpGp9c9fPE2HHVE7PF3-EogXx2Mj8uxeUJ2Byth0WVBhWRno1NSHWjeRAnWivoJ_RdxXmNab8g1JhjBKcP2BAbvXeeVhkT2K5FQspbtr4hxtIf3LyJOqhsoY4Pkl9RLpcjUV8dHCWXfOjoF2xRnTIm8W_Q7fxVQ6GTCbbt-fARZXuou2FOPUOyqa7kFjKnl1dSVALfYchDRt_nf4o5Wmd5IArcL0qyl8EiSF6XqmpsDY0Hx5lC5D4g"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface px-margin"><div class="flex flex-col w-full pb-8">
+<!-- Progress Header & Scenario Micro-Bar -->
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container px-3.5 py-2 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">À la boulangerie</span>
+</div>
+<!-- Autonomy Step Indicator (Dignified & Visual) -->
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="w-3 h-3 rounded-full bg-outline-variant"></span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium ml-1">Étape 2/3</span>
+</div>
+</div>
+<!-- Real-life Visual Context Card -->
+<div class="relative w-full rounded-lg overflow-hidden bg-surface-container-low shadow-sm mb-space-md">
+<div class="relative h-44 w-full">
+<img class="w-full h-full object-cover" data-alt="A warm, bright, friendly French bakery interior with golden baguettes, croissants, and a smiling baker behind a wooden counter welcoming a customer. Soft morning sunlight, clean, respectful, dignified photography in natural warm tones and royal cobalt accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvWJLLhEIm0B6YZQqUomPZYN8XEOuhMAndUzdfKnx94cM41_c3Wt-V7qkPxOe2CKRVvns53ipNJVji-1g76Pr17Nq2ray3W06JEZ5JZlnVlQvnG0iZKhuXU3b-Hpw9JqOG2FdzDyBygkeNq11G_LWAzdY4XCLxdsOEQI3ZhgFvWt18jpXcCW0x9kaOAPR28Ruxz_-7IBHhXycIMXpgw4tklxzXT-ngISnnzDTACmFlygbqy1c74DPomw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-inverse-surface/30 to-transparent flex flex-col justify-end p-margin">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">chat</span>
+</span>
+<span class="font-label-lg text-label-lg font-bold text-inverse-on-surface">Situation de la vie quotidienne</span>
+</div>
+<p class="font-body-lg text-body-lg text-surface-variant text-sm mt-0.5">Demander du pain avec politesse</p>
+</div>
+</div>
+</div>
+<!-- Conversational Flow (Dialogue Cards) -->
+<div class="flex flex-col gap-space-md mb-space-lg">
+<!-- Bubble 1: Le Commerçant -->
+<div class="flex items-start gap-space-xs">
+<div class="w-14 h-14 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-[32px]">face</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest p-space-md rounded-2xl rounded-tl-none shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant font-bold">Le boulanger</span>
+<button aria-label="Écouter le boulanger" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-primary active:translate-y-0.5 transition-all shadow-sm" onclick="triggerAudioSimulation(this, 'boulanger')" type="button">
+<span class="material-symbols-outlined text-[22px]">volume_up</span>
+<span class="font-label-md text-label-md font-semibold">Réécouter</span>
+</button>
+</div>
+<p class="font-body-xl text-body-xl text-on-surface font-semibold leading-snug">
+          « Bonjour Madame ! Qu’est-ce qui vous ferait plaisir ? »
+        </p>
+</div>
+</div>
+<!-- Bubble 2: L'Apprenant (Phrase à Répéter) -->
+<div class="flex items-start flex-row-reverse gap-space-xs">
+<div class="w-14 h-14 rounded-full bg-primary text-on-primary flex-shrink-0 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[32px]">mic</span>
+</div>
+<div class="flex-1 bg-primary-fixed p-space-md rounded-2xl rounded-tr-none shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-primary-fixed-variant font-bold">Votre réponse</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">touch_app</span> Répéter
+          </span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-2">
+<p class="font-headline-md text-headline-md text-primary font-bold tracking-tight">
+            « Bonjour, une baguette s'il vous plaît. »
+          </p>
+</div>
+<!-- Phonetic Rhythm & Syllables Pills for Confidence -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-on-primary-fixed font-semibold">Rythme des mots (touche pour entendre) :</span>
+<div class="flex flex-wrap gap-2">
+<button class="h-12 px-4 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shadow-[0_3px_0_#b4c5ff] active:translate-y-0.5 active:shadow-[0_1px_0_#b4c5ff] flex items-center gap-1.5" onclick="playWordAudio('bonjour')" type="button">
+<span>Bon-jour</span>
+<span class="material-symbols-outlined text-[18px] text-primary/70">volume_up</span>
+</button>
+<button class="h-12 px-4 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shadow-[0_3px_0_#b4c5ff] active:translate-y-0.5 active:shadow-[0_1px_0_#b4c5ff] flex items-center gap-1.5" onclick="playWordAudio('baguette')" type="button">
+<span>ba-guette</span>
+<span class="material-symbols-outlined text-[18px] text-primary/70">volume_up</span>
+</button>
+<button class="h-12 px-4 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shadow-[0_3px_0_#b4c5ff] active:translate-y-0.5 active:shadow-[0_1px_0_#b4c5ff] flex items-center gap-1.5" onclick="playWordAudio('silvousplait')" type="button">
+<span>s'il vous plaît</span>
+<span class="material-symbols-outlined text-[18px] text-primary/70">volume_up</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Audio Model Section: Slow & Clear Listening -->
+<div class="bg-surface-container-high rounded-lg p-space-md flex items-center justify-between gap-space-sm mb-space-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button class="w-16 h-16 rounded-full bg-primary text-on-primary shadow-[0_4px_0_#003ea8] active:translate-y-0.5 active:shadow-[0_1px_0_#003ea8] flex items-center justify-center flex-shrink-0 transition-transform" id="modelAudioBtn" onclick="toggleModelAudio()" type="button">
+<span class="material-symbols-outlined text-[36px]" id="modelAudioIcon" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Écouter le modèle</span>
+<span class="font-body-lg text-body-lg text-on-surface-variant font-normal">Voix calme et articulée</span>
+</div>
+</div>
+<button class="h-12 px-3 rounded-full bg-surface-container-lowest text-primary flex items-center gap-1 shadow-sm font-label-md text-label-md font-bold active:translate-y-0.5" id="slowBtn" onclick="toggleSlowPlayback()" type="button">
+<span class="material-symbols-outlined text-[20px]">speed</span>
+<span id="slowBtnText">1.0x</span>
+</button>
+</div>
+<!-- Centerpiece Interactive Microphone Recording Experience -->
+<div class="relative w-full rounded-2xl bg-surface-container-lowest p-space-lg shadow-md flex flex-col items-center text-center mb-space-lg">
+<!-- Instruction Pill -->
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container text-on-surface mb-space-md">
+<span class="material-symbols-outlined text-primary text-[22px] animate-pulse">touch_app</span>
+<span class="font-label-lg text-label-lg font-bold" id="recPrompt">Maintiens appuyé pour parler</span>
+</div>
+<!-- Live Animated Waveform Box -->
+<div class="w-full h-16 bg-surface-container-low rounded-xl flex items-center justify-center gap-1.5 px-4 mb-space-lg overflow-hidden">
+<div class="waveform-bar w-2 h-4 rounded-full bg-primary/40 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-6 rounded-full bg-primary/50 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-10 rounded-full bg-primary/70 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-5 rounded-full bg-primary/40 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-8 rounded-full bg-primary/60 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-12 rounded-full bg-primary transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-7 rounded-full bg-primary/60 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-9 rounded-full bg-primary/80 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-4 rounded-full bg-primary/30 transition-all duration-150"></div>
+<div class="waveform-bar w-2 h-6 rounded-full bg-primary/50 transition-all duration-150"></div>
+</div>
+<!-- Giant Tactile Pushable Mic Button -->
+<div class="relative flex items-center justify-center mb-space-md">
+<!-- Pulsing Sound Wave Ripple rings (activated during recording) -->
+<div class="absolute w-36 h-36 rounded-full bg-tertiary-fixed opacity-0 transition-all pointer-events-none scale-100" id="micRing1"></div>
+<div class="absolute w-44 h-44 rounded-full bg-tertiary-fixed-dim/40 opacity-0 transition-all pointer-events-none scale-100" id="micRing2"></div>
+<button aria-label="Enregistrer ma voix" class="relative z-10 w-28 h-28 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_6px_0_#003ea8] active:translate-y-1.5 active:shadow-[0_1px_0_#003ea8] transition-all select-none cursor-pointer" id="mainMicButton" onpointerdown="startVoiceRecord(event)" onpointerleave="stopVoiceRecord(event)" onpointerup="stopVoiceRecord(event)" type="button">
+<span class="material-symbols-outlined text-[54px]" id="micIcon" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-medium" id="recStatusSubtext">
+      Relâche quand tu as terminé
+    </p>
+</div>
+<!-- Instant Feedback & Reassurance Card (Delight Moment) -->
+<div class="hidden flex-col gap-space-md p-space-lg rounded-2xl bg-secondary-container text-on-secondary-container shadow-md mb-space-lg transition-all" id="feedbackCard">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[32px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-headline-md text-headline-md font-bold text-on-secondary-container">Bravo ! C'est très clair</span>
+</div>
+<!-- 3 Animated Stars -->
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary-container text-[26px] fill-1 animate-bounce">star</span>
+<span class="material-symbols-outlined text-tertiary-container text-[26px] fill-1 animate-bounce" style="animation-delay: 150ms;">star</span>
+<span class="material-symbols-outlined text-tertiary-container text-[26px] fill-1 animate-bounce" style="animation-delay: 300ms;">star</span>
+</div>
+</div>
+<p class="font-body-xl text-body-xl font-medium">
+      Votre intonation est naturelle et le boulanger vous comprend parfaitement !
+    </p>
+<!-- Auditory Validation: Replay My Own Voice -->
+<div class="flex items-center gap-space-sm pt-2">
+<button class="flex-1 h-14 rounded-full bg-surface-container-lowest text-secondary font-label-lg text-label-lg font-bold shadow-sm flex items-center justify-center gap-2 active:translate-y-0.5" onclick="playbackUserVoice()" type="button">
+<span class="material-symbols-outlined text-[26px]">headphones</span>
+<span>Écouter ma voix</span>
+</button>
+<button aria-label="Recommencer" class="w-14 h-14 rounded-full bg-surface-container-lowest text-on-surface-variant flex items-center justify-center shadow-sm active:translate-y-0.5" onclick="resetRecording()" type="button">
+<span class="material-symbols-outlined text-[24px]">replay</span>
+</button>
+</div>
+</div>
+<!-- Giant Next Step / Navigation Autonomy Action -->
+<div class="w-full flex flex-col gap-space-sm">
+<button class="w-full h-16 rounded-full bg-primary text-on-primary shadow-[0_5px_0_#003ea8] active:translate-y-1 active:shadow-[0_1px_0_#003ea8] font-headline-md text-headline-md font-bold flex items-center justify-center gap-3 transition-all" id="continueBtn" onclick="proceedNextExchange()" type="button">
+<span>Continuer l'échange</span>
+<span class="material-symbols-outlined text-[28px]">arrow_forward</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant py-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">verified_user</span>
+<span class="font-label-md text-label-md font-medium">Apprentissage sécurisé sans jugement</span>
+</div>
+</div>
+</div>
+<script>
+  let isRecording = false;
+  let isPlayingModel = false;
+  let isSlowMode = false;
+  let recordInterval = null;
+
+  function startVoiceRecord(e) {
+    if (e) e.preventDefault();
+    isRecording = true;
+    
+    // Tactile mic visual shift to warm listening amber
+    const btn = document.getElementById('mainMicButton');
+    const icon = document.getElementById('micIcon');
+    const ring1 = document.getElementById('micRing1');
+    const ring2 = document.getElementById('micRing2');
+    const prompt = document.getElementById('recPrompt');
+    const statusText = document.getElementById('recStatusSubtext');
+
+    btn.classList.remove('bg-primary');
+    btn.classList.add('bg-tertiary-container');
+    btn.classList.remove('shadow-[0_6px_0_#003ea8]');
+    btn.classList.add('shadow-[0_2px_0_#653e00]');
+    icon.textContent = 'graphic_eq';
+
+    ring1.classList.remove('opacity-0');
+    ring1.classList.add('opacity-40', 'animate-ping');
+    ring2.classList.remove('opacity-0');
+    ring2.classList.add('opacity-25', 'animate-pulse');
+
+    prompt.textContent = 'On vous écoute... continuez !';
+    statusText.textContent = 'Parlez à voix haute et claire';
+
+    // Animate audio waveform bars dynamically
+    const bars = document.querySelectorAll('.waveform-bar');
+    recordInterval = setInterval(() => {
+      bars.forEach(bar => {
+        const randomHeight = Math.floor(Math.random() * 40) + 12;
+        bar.style.height = `${randomHeight}px`;
+        bar.classList.add('bg-tertiary-container');
+        bar.classList.remove('bg-primary');
+      });
+    }, 120);
+  }
+
+  function stopVoiceRecord(e) {
+    if (!isRecording) return;
+    if (e) e.preventDefault();
+    isRecording = false;
+    clearInterval(recordInterval);
+
+    const btn = document.getElementById('mainMicButton');
+    const icon = document.getElementById('micIcon');
+    const ring1 = document.getElementById('micRing1');
+    const ring2 = document.getElementById('micRing2');
+    const prompt = document.getElementById('recPrompt');
+    const statusText = document.getElementById('recStatusSubtext');
+    const feedback = document.getElementById('feedbackCard');
+
+    // Reset Visuals
+    btn.classList.add('bg-primary');
+    btn.classList.remove('bg-tertiary-container');
+    btn.classList.add('shadow-[0_6px_0_#003ea8]');
+    btn.classList.remove('shadow-[0_2px_0_#653e00]');
+    icon.textContent = 'mic';
+
+    ring1.classList.add('opacity-0');
+    ring1.classList.remove('opacity-40', 'animate-ping');
+    ring2.classList.add('opacity-0');
+    ring2.classList.remove('opacity-25', 'animate-pulse');
+
+    prompt.textContent = 'Enregistrement terminé';
+    statusText.textContent = 'Superbe ! Voici votre résultat :';
+
+    const bars = document.querySelectorAll('.waveform-bar');
+    bars.forEach((bar, idx) => {
+      bar.style.height = `${14 + (idx % 3) * 8}px`;
+      bar.classList.remove('bg-tertiary-container');
+      bar.classList.add('bg-primary');
+    });
+
+    // Reveal Feedback Card smoothly
+    feedback.classList.remove('hidden');
+    feedback.classList.add('flex');
+    feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function toggleModelAudio() {
+    const icon = document.getElementById('modelAudioIcon');
+    const btn = document.getElementById('modelAudioBtn');
+    isPlayingModel = !isPlayingModel;
+
+    if (isPlayingModel) {
+      icon.textContent = 'pause';
+      btn.classList.add('scale-105');
+      setTimeout(() => {
+        icon.textContent = 'play_arrow';
+        btn.classList.remove('scale-105');
+        isPlayingModel = false;
+      }, 3200);
+    } else {
+      icon.textContent = 'play_arrow';
+      btn.classList.remove('scale-105');
+    }
+  }
+
+  function toggleSlowPlayback() {
+    isSlowMode = !isSlowMode;
+    const txt = document.getElementById('slowBtnText');
+    const btn = document.getElementById('slowBtn');
+    if (isSlowMode) {
+      txt.textContent = '0.75x Lent';
+      btn.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+    } else {
+      txt.textContent = '1.0x';
+      btn.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+    }
+  }
+
+  function playWordAudio(word) {
+    // Tactile acoustic confirmation simulation
+    if ('vibrate' in navigator) {
+      navigator.vibrate(30);
+    }
+  }
+
+  function triggerAudioSimulation(buttonElement, target) {
+    const originalContent = buttonElement.innerHTML;
+    buttonElement.innerHTML = `<span class="material-symbols-outlined text-[22px] animate-spin">autorenew</span><span class="font-label-md text-label-md font-bold">Lecture...</span>`;
+    setTimeout(() => {
+      buttonElement.innerHTML = originalContent;
+    }, 2200);
+  }
+
+  function playbackUserVoice() {
+    const feedback = document.getElementById('feedbackCard');
+    feedback.classList.add('opacity-80');
+    setTimeout(() => {
+      feedback.classList.remove('opacity-80');
+    }, 2500);
+  }
+
+  function resetRecording() {
+    document.getElementById('feedbackCard').classList.add('hidden');
+    document.getElementById('feedbackCard').classList.remove('flex');
+    document.getElementById('recPrompt').textContent = 'Maintiens appuyé pour parler';
+    document.getElementById('recStatusSubtext').textContent = 'Relâche quand tu as terminé';
+  }
+
+  function proceedNextExchange() {
+    const btn = document.getElementById('continueBtn');
+    btn.innerHTML = `<span class="material-symbols-outlined text-[28px] animate-spin">sync</span><span>Chargement...</span>`;
+    setTimeout(() => {
+      btn.innerHTML = `<span class="material-symbols-outlined text-[28px]">check</span><span>Mission réussie !</span>`;
+      btn.classList.remove('bg-primary');
+      btn.classList.add('bg-secondary');
+    }, 1200);
+  }
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(19,27,46,0.06)]" data-active-classes="bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8]"><div class="flex justify-around items-center h-24 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="accueil" href="#"><span class="material-symbols-outlined text-[32px]">cottage</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Accueil</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="ecrire" href="#"><span class="material-symbols-outlined text-[32px]">draw</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Écrire</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="lire" href="#"><span class="material-symbols-outlined text-[32px]">menu_book</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Lire</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl transition-all bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8]" data-path="parler" href="#"><span class="material-symbols-outlined text-[32px]">record_voice_over</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Parler</span></a></div></nav></body></html>

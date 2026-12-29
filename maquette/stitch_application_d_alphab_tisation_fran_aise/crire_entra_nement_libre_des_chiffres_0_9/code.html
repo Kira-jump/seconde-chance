@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24..48,400..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#eeefff", "on-surface": "#131b2e", "on-tertiary": "#ffffff", "surface-container": "#eaedff", "on-error-container": "#93000a", "on-secondary-fixed": "#002113", "on-primary-fixed": "#00174b", "on-primary": "#ffffff", "error": "#ba1a1a", "on-error": "#ffffff", "primary-fixed": "#dbe1ff", "secondary-fixed": "#6ffbbe", "secondary-container": "#6cf8bb", "primary-container": "#2563eb", "tertiary-container": "#996100", "surface-container-lowest": "#ffffff", "inverse-surface": "#283044", "on-background": "#131b2e", "outline-variant": "#c3c6d7", "error-container": "#ffdad6", "tertiary-fixed-dim": "#ffb95f", "on-primary-fixed-variant": "#003ea8", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#005236", "surface-dim": "#d2d9f4", "outline": "#737686", "on-secondary-container": "#00714d", "secondary": "#006c49", "on-tertiary-container": "#ffeedd", "primary": "#004ac6", "primary-fixed-dim": "#b4c5ff", "surface-variant": "#dae2fd", "surface-container-high": "#e2e7ff", "inverse-on-surface": "#eef0ff", "surface-container-highest": "#dae2fd", "inverse-primary": "#b4c5ff", "background": "#faf8ff", "surface": "#faf8ff", "secondary-fixed-dim": "#4edea3", "on-tertiary-fixed-variant": "#653e00", "tertiary-fixed": "#ffddb8", "tertiary": "#784b00", "on-tertiary-fixed": "#2a1700", "surface-bright": "#faf8ff", "surface-tint": "#0053db", "on-surface-variant": "#434655", "surface-container-low": "#f2f3ff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "gutter": "1rem", "space-sm": "0.75rem", "space-md": "1.25rem", "space-xl": "2.5rem", "margin": "1.25rem", "gutter-tablet": "1.5rem", "space-xs": "0.375rem", "space-lg": "1.75rem", "margin-tablet": "2rem" }, fontFamily: { "headline-md": ["Lexend"], "body-lg": ["Lexend"], "headline-lg-mobile": ["Lexend"], "display-phoneme": ["Lexend"], "label-lg": ["Lexend"], "body-xl": ["Lexend"], "headline-lg": ["Lexend"], "label-md": ["Lexend"] }, fontSize: { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "display-phoneme": ["56px", { "lineHeight": "64px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-xl": ["20px", { "lineHeight": "30px", "letterSpacing": "0.015em", "fontWeight": "500" }], "headline-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "label-md": ["16px", { "lineHeight": "22px", "fontWeight": "500" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-lg text-body-lg text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><img alt="Clé de Lecture Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBprrJI_N_UUsZpoOvF-I_QpHCtctSutlcNunNXQFMbc81_E-0VM4R1tF0ncW7CyqmyXE_J3rOB-OIZDrFqf9Hy7DmU7SJXC337LroilrkvQDCsC37fjazWuvPbPuZISluJk7FsaHL1C5A-rM05Ihl5cwzLHfec3sTO6GI78twLzMZmWDT-QLNGyrvNzAa5oMpa2a2ZQfu2A-zjWja-NOGdqN2JWEhRoBOJi0dKMUfmEPsN0lKReLREhw"/><div class="flex flex-col"><span class="font-headline-md text-label-lg font-bold text-primary leading-tight tracking-tight">Clé de Lecture</span><span class="font-label-md text-label-md text-on-surface-variant font-medium">Écrire</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Aide Vocale" class="flex items-center gap-1.5 h-12 px-3.5 rounded-full bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8] active:translate-y-0.5 active:shadow-[0_2px_0_#003ea8] transition-all focus:outline-none" type="button"><span class="material-symbols-outlined text-[24px] animate-pulse">volume_up</span><span class="font-label-md text-label-md font-bold hidden xs:inline">Aide</span></button><div class="flex items-center gap-1 h-12 px-3 rounded-full bg-surface-container-high text-tertiary shadow-[0_3px_0_#d2d9f4]"><span class="material-symbols-outlined text-[22px] text-tertiary-container fill-1">star</span><span class="font-label-lg text-label-lg font-bold text-on-surface">12</span></div><button aria-label="Profil Utilisateur" class="w-12 h-12 rounded-full p-0.5 flex items-center justify-center bg-surface-container hover:bg-surface-variant transition-colors" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-fpGp9c9fPE2HHVE7PF3-EogXx2Mj8uxeUJ2Byth0WVBhWRno1NSHWjeRAnWivoJ_RdxXmNab8g1JhjBKcP2BAbvXeeVhkT2K5FQspbtr4hxtIf3LyJOqhsoY4Pkl9RLpcjUV8dHCWXfOjoF2xRnTIm8W_Q7fxVQ6GTCbbt-fARZXuou2FOPUOyqa7kFjKnl1dSVALfYchDRt_nf4o5Wmd5IArcL0qyl8EiSF6XqmpsDY0Hx5lC5D4g"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface px-margin"><div class="flex flex-col w-full pb-8 space-y-space-md">
+<!-- Entête de Consigne & Guidage Vocal Simplifié -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Écrire les Chiffres</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold leading-tight">Tracé libre (0 à 9)</h1>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-secondary-fixed text-on-secondary-fixed rounded-full shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">draw</span>
+<span class="font-label-md text-label-md font-semibold">Sans contrainte</span>
+</div>
+</div>
+<!-- Bannière Consigne Vocale Ultra-accessible -->
+<div class="bg-surface-container p-space-sm rounded-lg flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="Écouter la consigne vocale" class="w-14 h-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-[0_4px_0_#003ea8] active:translate-y-1 active:shadow-[0_1px_0_#003ea8] shrink-0 transition-transform" id="btn-audio-consigne" type="button">
+<span class="material-symbols-outlined text-[32px] animate-pulse">volume_up</span>
+</button>
+<p class="font-body-lg text-body-lg text-on-surface font-medium leading-snug">
+          Choisis un chiffre et entraîne-toi à le tracer au doigt !
+        </p>
+</div>
+</div>
+</section>
+<!-- Sélecteur Tactile Horizontal des Chiffres 0 à 9 -->
+<section aria-label="Choix du chiffre à tracer" class="w-full flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Touchez un chiffre pour l'écouter</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Chiffre 5 actif</span>
+</div>
+<div class="overflow-x-auto no-scrollbar py-1 -mx-margin px-margin flex items-center gap-space-sm scroll-smooth" id="chiffres-carousel">
+<!-- 0 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>0</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 1 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>1</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 2 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>2</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 3 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>3</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 4 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>4</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 5 (Actif - mis en valeur cobalt) -->
+<button class="digit-btn shrink-0 w-16 h-20 rounded-lg bg-primary-container text-on-primary-container font-display-phoneme text-display-phoneme font-bold flex flex-col items-center justify-center shadow-[0_4px_0_#003ea8] relative scale-105 active:scale-100 transition-all" type="button">
+<span class="leading-none">5</span>
+<div class="absolute -top-2 -right-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full p-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-tertiary fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-on-primary-container mt-1">volume_up</span>
+</button>
+<!-- 6 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>6</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 7 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>7</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 8 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>8</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+<!-- 9 -->
+<button class="digit-btn shrink-0 w-14 h-16 rounded-lg bg-surface-container-lowest text-on-surface font-headline-lg-mobile text-headline-lg-mobile font-bold flex flex-col items-center justify-center shadow-sm relative active:scale-95 transition-all" type="button">
+<span>9</span>
+<span class="material-symbols-outlined text-[14px] text-outline">volume_up</span>
+</button>
+</div>
+</section>
+<!-- Carte d'Identité Multisensorielle du Chiffre Actif (5) -->
+<section class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Prononciation & Phonétique -->
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button aria-label="Prononcer CINQ" class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_4px_0_#003ea8] active:translate-y-1 active:shadow-[0_1px_0_#003ea8] transition-transform" id="btn-sound-number" type="button">
+<span class="material-symbols-outlined text-[36px]">volume_up</span>
+</button>
+<div class="flex flex-col">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">CINQ</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium tracking-widest">[sɛ̃k]</span>
+</div>
+</div>
+<!-- Bouton Audio Lent -->
+<button aria-label="Écoute lente" class="flex flex-col items-center justify-center px-3 py-2 bg-surface-container-high text-on-surface rounded-xl shadow-[0_2px_0_#c3c6d7] active:translate-y-0.5" id="btn-sound-slow" type="button">
+<span class="material-symbols-outlined text-[24px] text-tertiary">slow_motion_video</span>
+<span class="font-label-md text-label-md font-semibold">Lent</span>
+</button>
+</div>
+<!-- Repères Visuels Intuitifs : Doigts & Jetons de comptage -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Pictogramme Doigts de la main -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex flex-col items-center text-center shadow-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mb-1">Avec la main</span>
+<!-- Paume de main ouverte stylisée (5 doigts) -->
+<div class="w-16 h-16 rounded-full bg-secondary-fixed-dim/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[44px]" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface mt-1">5 doigts</span>
+</div>
+<!-- Quantité de jetons/points -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex flex-col items-center justify-center text-center shadow-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mb-1.5">Quantité (5 jetons)</span>
+<div class="flex items-center justify-center gap-1.5 flex-wrap max-w-[120px] py-1">
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+</div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface mt-1.5">● ● ● ● ●</span>
+</div>
+</div>
+<!-- Guide de Tracé Fléché Simplifié -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex items-center justify-between gap-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold font-label-lg">
+          1-2-3
+        </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Ordre des traits</span>
+<span class="font-label-md text-label-md text-on-surface-variant">1. Trait bas → 2. Ventre rond → 3. Barre chapeau</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[28px] text-primary">alt_route</span>
+</div>
+</section>
+<!-- Grande Ardoise Tactile de Tracé Libre -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">edit_note</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Mon Ardoise de Tracé</h2>
+</div>
+<!-- Bascule Modèle en filigrane on/off -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-high rounded-full shadow-sm text-on-surface active:scale-95 transition-all" id="toggle-filigrane" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary" id="icon-filigrane">visibility</span>
+<span class="font-label-md text-label-md font-semibold" id="text-filigrane">Modèle visible</span>
+</button>
+</div>
+<!-- Surface Ardoise Interactive (Canvas tactile) -->
+<div class="relative w-full h-80 rounded-lg bg-surface-container-lowest shadow-md overflow-hidden touch-none select-none flex items-center justify-center">
+<!-- Repère de lignes Seyès très estompées -->
+<div class="absolute inset-0 pointer-events-none flex flex-col justify-between py-6 px-4 opacity-40">
+<div class="w-full border-t border-dashed border-outline-variant h-0"></div>
+<div class="w-full border-t-2 border-solid border-primary/40 h-0"></div>
+<div class="w-full border-t border-dashed border-outline-variant h-0"></div>
+<div class="w-full border-t-2 border-solid border-outline-variant h-0"></div>
+</div>
+<!-- Modèle en Filigrane (SVG 5 avec flèches indicatives) -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center transition-opacity duration-300" id="model-trace">
+<svg class="w-56 h-72 text-surface-dim fill-none stroke-current" viewbox="0 0 100 130">
+<!-- Tracé guide 5 pointillé épais -->
+<path d="M 68,22 L 32,22 L 30,58 C 36,54 48,52 64,58 C 78,64 82,78 80,94 C 76,112 58,118 36,114 C 26,112 20,104 20,104" stroke-dasharray="1 8" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"></path>
+<!-- Repères étapes 1, 2, 3 -->
+<circle cx="32" cy="24" fill="#2563eb" r="5" stroke="none"></circle>
+<text fill="#ffffff" font-family="Lexend" font-size="6" font-weight="bold" text-anchor="middle" x="32" y="27">1</text>
+<circle cx="30" cy="58" fill="#006c49" r="5" stroke="none"></circle>
+<text fill="#ffffff" font-family="Lexend" font-size="6" font-weight="bold" text-anchor="middle" x="30" y="61">2</text>
+<circle cx="68" cy="22" fill="#784b00" r="5" stroke="none"></circle>
+<text fill="#ffffff" font-family="Lexend" font-size="6" font-weight="bold" text-anchor="middle" x="68" y="25">3</text>
+</svg>
+</div>
+<!-- Canvas HTML5 pour écriture directe au doigt -->
+<canvas class="relative z-10 w-full h-full cursor-crosshair" id="slate-canvas"></canvas>
+<!-- Petit badge aide tactile -->
+<div class="absolute bottom-3 right-3 z-20 pointer-events-none bg-surface-container/90 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm text-on-surface-variant font-label-md text-label-md font-medium">
+<span class="material-symbols-outlined text-[18px] text-primary">touch_app</span>
+<span>Tracez avec le doigt</span>
+</div>
+</div>
+<!-- Boîte à Outils Tactile de l'Ardoise -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex items-center justify-between gap-space-xs">
+<!-- Outil Feutre Bleu (Actif) -->
+<button aria-label="Feutre d'écriture bleu" class="flex-1 py-3 px-2 rounded-xl bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#003ea8] active:translate-y-0.5 transition-all" id="tool-pen" type="button">
+<span class="material-symbols-outlined text-[26px]">edit</span>
+<span class="font-label-md text-label-md font-bold">Feutre</span>
+</button>
+<!-- Outil Gomme -->
+<button aria-label="Gomme effaceuse" class="flex-1 py-3 px-2 rounded-xl bg-surface-container text-on-surface flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 transition-all" id="tool-eraser" type="button">
+<span class="material-symbols-outlined text-[26px]">ink_eraser</span>
+<span class="font-label-md text-label-md font-bold">Gomme</span>
+</button>
+<!-- Épaisseur Trait (Pinceau fin ou épais) -->
+<button aria-label="Changer l'épaisseur du trait" class="flex-1 py-3 px-2 rounded-xl bg-surface-container text-on-surface flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 transition-all" id="tool-size" type="button">
+<span class="material-symbols-outlined text-[26px]">line_weight</span>
+<span class="font-label-md text-label-md font-bold" id="label-size">Épais</span>
+</button>
+<!-- Effacer Tout -->
+<button aria-label="Effacer toute l'ardoise" class="flex-1 py-3 px-2 rounded-xl bg-surface-container text-error flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 transition-all" id="tool-clear" type="button">
+<span class="material-symbols-outlined text-[26px]">delete_sweep</span>
+<span class="font-label-md text-label-md font-bold">Effacer</span>
+</button>
+</div>
+</section>
+<!-- Zone de Feedback Bienveillant & Jauge d'Étoiles -->
+<section class="bg-secondary-container text-on-secondary-container p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">sentiment_very_satisfied</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold leading-tight">Bravo ! Beau geste</span>
+<span class="font-body-lg text-body-lg font-medium leading-snug">Tu traces le 5 de mieux en mieux.</span>
+</div>
+</div>
+<!-- Bouton d'écoute des félicitations -->
+<button aria-label="Écouter les encouragements" class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm shrink-0 active:scale-95" id="btn-audio-bravo" type="button">
+<span class="material-symbols-outlined text-[26px]">volume_up</span>
+</button>
+</div>
+<!-- Récompense Étoiles d'encouragement -->
+<div class="flex items-center justify-between bg-surface-container-lowest/80 backdrop-blur-sm p-space-sm rounded-xl">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Étoiles d'entraînement :</span>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[28px] fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px] fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px] fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</section>
+<!-- Boutons d'Action Principaux en Bas de Page -->
+<section class="flex flex-col gap-space-sm pt-2">
+<!-- Gros Bouton Principal Vert Émeraude "Valider / Chiffre Suivant" -->
+<button class="w-full h-16 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold flex items-center justify-center gap-3 shadow-[0_5px_0_#005236] active:translate-y-1 active:shadow-[0_1px_0_#005236] transition-all" id="btn-validate" type="button">
+<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Passer au Chiffre 6</span>
+<span class="material-symbols-outlined text-[28px]">arrow_forward</span>
+</button>
+<!-- Bouton Secondaire Réécouter -->
+<button class="w-full h-14 rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 active:shadow-[0_1px_0_#c3c6d7] transition-all" id="btn-repeat" type="button">
+<span class="material-symbols-outlined text-[24px] text-primary">replay</span>
+<span>Réécouter la prononciation</span>
+</button>
+</section>
+</div>
+<script>
+  (function () {
+    // Initialisation Canvas Dessin Tactile
+    const canvas = document.getElementById('slate-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+
+    // Adapter résolution selon conteneur parent
+    function resizeCanvas() {
+      const rect = canvas.getBoundingClientRect();
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = '#2563eb'; // Couleur cobalt primaire
+      ctx.lineWidth = 14;
+    }
+
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    let drawing = false;
+    let isEraser = false;
+    let lineWidthMode = 'thick'; // 'thick' (14) or 'thin' (7)
+
+    function getPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return {
+        x: clientX - rect.left,
+        y: clientY - rect.top
+      };
+    }
+
+    function startDraw(e) {
+      drawing = true;
+      const { x, y } = getPos(e);
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      e.preventDefault();
+    }
+
+    function moveDraw(e) {
+      if (!drawing) return;
+      const { x, y } = getPos(e);
+      ctx.lineTo(x, y);
+      ctx.stroke();
+      e.preventDefault();
+    }
+
+    function stopDraw() {
+      if (drawing) {
+        ctx.closePath();
+        drawing = false;
+      }
+    }
+
+    // Touch & Mouse Events
+    canvas.addEventListener('mousedown', startDraw);
+    canvas.addEventListener('mousemove', moveDraw);
+    window.addEventListener('mouseup', stopDraw);
+
+    canvas.addEventListener('touchstart', startDraw, { passive: false });
+    canvas.addEventListener('touchmove', moveDraw, { passive: false });
+    window.addEventListener('touchend', stopDraw);
+    window.addEventListener('touchcancel', stopDraw);
+
+    // Outil Feutre
+    const toolPen = document.getElementById('tool-pen');
+    const toolEraser = document.getElementById('tool-eraser');
+    const toolSize = document.getElementById('tool-size');
+    const toolClear = document.getElementById('tool-clear');
+    const labelSize = document.getElementById('label-size');
+
+    if (toolPen && toolEraser) {
+      toolPen.addEventListener('click', () => {
+        isEraser = false;
+        ctx.strokeStyle = '#2563eb';
+        ctx.lineWidth = lineWidthMode === 'thick' ? 14 : 7;
+        toolPen.className = "flex-1 py-3 px-2 rounded-xl bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#003ea8] active:translate-y-0.5 transition-all";
+        toolEraser.className = "flex-1 py-3 px-2 rounded-xl bg-surface-container text-on-surface flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 transition-all";
+      });
+
+      toolEraser.addEventListener('click', () => {
+        isEraser = true;
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 28;
+        toolEraser.className = "flex-1 py-3 px-2 rounded-xl bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#003ea8] active:translate-y-0.5 transition-all";
+        toolPen.className = "flex-1 py-3 px-2 rounded-xl bg-surface-container text-on-surface flex flex-col items-center justify-center gap-1 shadow-[0_3px_0_#c3c6d7] active:translate-y-0.5 transition-all";
+      });
+    }
+
+    // Changer Épaisseur
+    if (toolSize && labelSize) {
+      toolSize.addEventListener('click', () => {
+        if (lineWidthMode === 'thick') {
+          lineWidthMode = 'thin';
+          labelSize.textContent = 'Fin';
+          if (!isEraser) ctx.lineWidth = 7;
+        } else {
+          lineWidthMode = 'thick';
+          labelSize.textContent = 'Épais';
+          if (!isEraser) ctx.lineWidth = 14;
+        }
+      });
+    }
+
+    // Effacer Tout
+    if (toolClear) {
+      toolClear.addEventListener('click', () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      });
+    }
+
+    // Bascule modèle filigrane
+    const toggleFiligrane = document.getElementById('toggle-filigrane');
+    const modelTrace = document.getElementById('model-trace');
+    const iconFiligrane = document.getElementById('icon-filigrane');
+    const textFiligrane = document.getElementById('text-filigrane');
+    let modelVisible = true;
+
+    if (toggleFiligrane && modelTrace && iconFiligrane && textFiligrane) {
+      toggleFiligrane.addEventListener('click', () => {
+        modelVisible = !modelVisible;
+        if (modelVisible) {
+          modelTrace.style.opacity = '1';
+          iconFiligrane.textContent = 'visibility';
+          textFiligrane.textContent = 'Modèle visible';
+        } else {
+          modelTrace.style.opacity = '0';
+          iconFiligrane.textContent = 'visibility_off';
+          textFiligrane.textContent = 'Sans modèle';
+        }
+      });
+    }
+
+    // Micro-interactions Synthèse Vocale Web Audio API (secours bienveillant)
+    function speakText(text, rate = 0.9) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'fr-FR';
+        utterance.rate = rate;
+        window.speechSynthesis.speak(utterance);
+      }
+    }
+
+    document.getElementById('btn-audio-consigne')?.addEventListener('click', () => {
+      speakText("Choisis un chiffre et entraîne-toi à le tracer au doigt !");
+    });
+
+    document.getElementById('btn-sound-number')?.addEventListener('click', () => {
+      speakText("Cinq !");
+    });
+
+    document.getElementById('btn-sound-slow')?.addEventListener('click', () => {
+      speakText("Ciiiinnnq", 0.5);
+    });
+
+    document.getElementById('btn-repeat')?.addEventListener('click', () => {
+      speakText("Cinq");
+    });
+
+    document.getElementById('btn-audio-bravo')?.addEventListener('click', () => {
+      speakText("Superbe tracé ! Tu progresses très bien.");
+    });
+
+    // Clic pastilles chiffres
+    const digitButtons = document.querySelectorAll('.digit-btn');
+    digitButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.querySelector('span')?.textContent?.trim();
+        if (val) {
+          speakText(val);
+        }
+      });
+    });
+
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(19,27,46,0.06)]" data-active-classes="bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8]"><div class="flex justify-around items-center h-24 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="accueil" href="#"><span class="material-symbols-outlined text-[32px]">cottage</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Accueil</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="ecrire" href="#"><span class="material-symbols-outlined text-[32px]">draw</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Écrire</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="lire" href="#"><span class="material-symbols-outlined text-[32px]">menu_book</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Lire</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="parler" href="#"><span class="material-symbols-outlined text-[32px]">record_voice_over</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Parler</span></a></div></nav></body></html>

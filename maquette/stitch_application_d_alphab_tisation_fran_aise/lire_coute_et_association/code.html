@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24..48,400..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#eeefff", "on-surface": "#131b2e", "on-tertiary": "#ffffff", "surface-container": "#eaedff", "on-error-container": "#93000a", "on-secondary-fixed": "#002113", "on-primary-fixed": "#00174b", "on-primary": "#ffffff", "error": "#ba1a1a", "on-error": "#ffffff", "primary-fixed": "#dbe1ff", "secondary-fixed": "#6ffbbe", "secondary-container": "#6cf8bb", "primary-container": "#2563eb", "tertiary-container": "#996100", "surface-container-lowest": "#ffffff", "inverse-surface": "#283044", "on-background": "#131b2e", "outline-variant": "#c3c6d7", "error-container": "#ffdad6", "tertiary-fixed-dim": "#ffb95f", "on-primary-fixed-variant": "#003ea8", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#005236", "surface-dim": "#d2d9f4", "outline": "#737686", "on-secondary-container": "#00714d", "secondary": "#006c49", "on-tertiary-container": "#ffeedd", "primary": "#004ac6", "primary-fixed-dim": "#b4c5ff", "surface-variant": "#dae2fd", "surface-container-high": "#e2e7ff", "inverse-on-surface": "#eef0ff", "surface-container-highest": "#dae2fd", "inverse-primary": "#b4c5ff", "background": "#faf8ff", "surface": "#faf8ff", "secondary-fixed-dim": "#4edea3", "on-tertiary-fixed-variant": "#653e00", "tertiary-fixed": "#ffddb8", "tertiary": "#784b00", "on-tertiary-fixed": "#2a1700", "surface-bright": "#faf8ff", "surface-tint": "#0053db", "on-surface-variant": "#434655", "surface-container-low": "#f2f3ff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "gutter": "1rem", "space-sm": "0.75rem", "space-md": "1.25rem", "space-xl": "2.5rem", "margin": "1.25rem", "gutter-tablet": "1.5rem", "space-xs": "0.375rem", "space-lg": "1.75rem", "margin-tablet": "2rem" }, fontFamily: { "headline-md": ["Lexend"], "body-lg": ["Lexend"], "headline-lg-mobile": ["Lexend"], "display-phoneme": ["Lexend"], "label-lg": ["Lexend"], "body-xl": ["Lexend"], "headline-lg": ["Lexend"], "label-md": ["Lexend"] }, fontSize: { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "display-phoneme": ["56px", { "lineHeight": "64px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-xl": ["20px", { "lineHeight": "30px", "letterSpacing": "0.015em", "fontWeight": "500" }], "headline-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "label-md": ["16px", { "lineHeight": "22px", "fontWeight": "500" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-lg text-body-lg text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><img alt="Clé de Lecture Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBprrJI_N_UUsZpoOvF-I_QpHCtctSutlcNunNXQFMbc81_E-0VM4R1tF0ncW7CyqmyXE_J3rOB-OIZDrFqf9Hy7DmU7SJXC337LroilrkvQDCsC37fjazWuvPbPuZISluJk7FsaHL1C5A-rM05Ihl5cwzLHfec3sTO6GI78twLzMZmWDT-QLNGyrvNzAa5oMpa2a2ZQfu2A-zjWja-NOGdqN2JWEhRoBOJi0dKMUfmEPsN0lKReLREhw"/><div class="flex flex-col"><span class="font-headline-md text-label-lg font-bold text-primary leading-tight tracking-tight">Clé de Lecture</span><span class="font-label-md text-label-md text-on-surface-variant font-medium">Lire</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Aide Vocale" class="flex items-center gap-1.5 h-12 px-3.5 rounded-full bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8] active:translate-y-0.5 active:shadow-[0_2px_0_#003ea8] transition-all focus:outline-none" type="button"><span class="material-symbols-outlined text-[24px] animate-pulse">volume_up</span><span class="font-label-md text-label-md font-bold hidden xs:inline">Aide</span></button><div class="flex items-center gap-1 h-12 px-3 rounded-full bg-surface-container-high text-tertiary shadow-[0_3px_0_#d2d9f4]"><span class="material-symbols-outlined text-[22px] text-tertiary-container fill-1">star</span><span class="font-label-lg text-label-lg font-bold text-on-surface">12</span></div><button aria-label="Profil Utilisateur" class="w-12 h-12 rounded-full p-0.5 flex items-center justify-center bg-surface-container hover:bg-surface-variant transition-colors" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-fpGp9c9fPE2HHVE7PF3-EogXx2Mj8uxeUJ2Byth0WVBhWRno1NSHWjeRAnWivoJ_RdxXmNab8g1JhjBKcP2BAbvXeeVhkT2K5FQspbtr4hxtIf3LyJOqhsoY4Pkl9RLpcjUV8dHCWXfOjoF2xRnTIm8W_Q7fxVQ6GTCbbt-fARZXuou2FOPUOyqa7kFjKnl1dSVALfYchDRt_nf4o5Wmd5IArcL0qyl8EiSF6XqmpsDY0Hx5lC5D4g"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface px-margin"><div class="flex flex-col w-full pb-8">
+<!-- Theme Banner & Multi-modal Progress Indicator -->
+<section class="w-full bg-surface-container-low rounded-lg p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[24px]">storefront</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-tertiary">Vie pratique</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Au marché &amp; boulangerie</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+<span class="font-label-md text-label-md font-bold tracking-tight">2 / 5</span>
+</div>
+</div>
+<!-- Visual Stepper Progress Bar -->
+<div class="w-full flex items-center gap-2 pt-1">
+<div class="h-3.5 flex-1 rounded-full bg-secondary shadow-inner"></div>
+<div class="h-3.5 flex-1 rounded-full bg-primary-container relative shadow-inner">
+<span class="absolute -top-1 right-0 w-5 h-5 rounded-full bg-primary flex items-center justify-center shadow-md ring-2 ring-surface-container-low">
+<span class="w-2 h-2 rounded-full bg-on-primary animate-ping"></span>
+</span>
+</div>
+<div class="h-3.5 flex-1 rounded-full bg-surface-variant"></div>
+<div class="h-3.5 flex-1 rounded-full bg-surface-variant"></div>
+<div class="h-3.5 flex-1 rounded-full bg-surface-variant"></div>
+</div>
+</section>
+<!-- Central Sound Station -->
+<section class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col items-center text-center relative mb-space-md">
+<!-- Instruction Pill with Voice Cues -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container text-on-surface mb-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary animate-bounce">touch_app</span>
+<span class="font-label-md text-label-md font-semibold">Touche pour écouter :</span>
+</div>
+<!-- Giant Tactile Speaker Hero Button -->
+<div class="relative my-2">
+<!-- Pulsing Ambient Ripple -->
+<div class="absolute -inset-3 rounded-full bg-primary-fixed opacity-70 animate-ping pointer-events-none"></div>
+<button aria-label="Écouter le mot à trouver" class="relative w-28 h-28 rounded-full bg-primary text-on-primary flex flex-col items-center justify-center shadow-[0_6px_0_#003ea8] active:translate-y-1 active:shadow-[0_2px_0_#003ea8] transition-all cursor-pointer focus:outline-none" id="main-audio-btn" type="button">
+<span class="material-symbols-outlined text-[48px]" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+<span class="font-label-md text-label-md font-bold uppercase tracking-wider mt-0.5">Écouter</span>
+</button>
+</div>
+<!-- Target Word Presentation -->
+<div class="mt-3 flex flex-col items-center">
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-wide text-primary">
+        LE PAIN
+      </div>
+<div class="flex items-center gap-2 mt-1 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">hearing</span>
+<span>Prononciation : <strong class="text-on-surface font-semibold">[ pɛ̃ ]</strong></span>
+</div>
+</div>
+<!-- Slow Speed Syllable Assist Mode -->
+<div class="w-full mt-space-sm pt-space-xs flex justify-center">
+<button class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed shadow-[0_3px_0_#ffb95f] active:translate-y-0.5 active:shadow-[0_1px_0_#ffb95f] transition-all focus:outline-none" id="slow-audio-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">cruelty_free</span>
+<span class="font-label-md text-label-md font-bold">Mode lent : « LE - PAIN »</span>
+</button>
+</div>
+</section>
+<!-- Prompt Instruction Bar -->
+<div class="flex items-center justify-between px-1 mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">checklist</span>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Choisis la bonne image</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">1 bonne réponse</span>
+</div>
+<!-- 4 Big Tactile Visual Choice Cards (2x2 Grid) -->
+<div aria-label="Options d'images" class="grid grid-cols-2 gap-space-sm w-full mb-space-md" role="radiogroup">
+<!-- Option A: Le Pain (Active/Selected State) -->
+<div aria-checked="true" class="choice-card group relative bg-surface-container-lowest rounded-lg p-2.5 shadow-[0_5px_0_#004ac6] bg-primary-fixed/20 flex flex-col items-center cursor-pointer transition-all active:translate-y-1 active:shadow-[0_2px_0_#004ac6]" data-correct="true" role="radio" tabindex="0">
+<!-- Selection Validation Badge -->
+<div class="absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[20px] font-bold">done</span>
+</div>
+<!-- Mini Audio Pronounce Button -->
+<button aria-label="Écouter le mot pain" class="speaker-opt-btn absolute top-2 right-2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest text-primary shadow-md flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+</button>
+<!-- Image Display -->
+<div class="w-full h-28 rounded-DEFAULT overflow-hidden bg-surface-container mb-2">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A warm artisan French baguette and rustic sourdough bread freshly baked on a clean bakery wooden counter, bathed in soft golden morning sunlight with delicate flour dusting, crisp photorealistic clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7QKdPnRO2i0gWsbpb78i0f1b_hxgdxQtMxxpMSg0gs-eloPpTm6IFvXk8YL6cCfrOgYHvxkQtJMEYJ3TKf6nKoXY1nBpB1oqmf6AeD6lEfvnYR4Gw5dcsWH4ILQu7xooh_TTIY0QclkLH5JrIkucKxQtJNt0cQNNM5imfFBKa-tJEXbyX_qc_EZ_BnoFGOuSJmeIaKDcj6NWDhfoYdg0cz8uM3wyxD59fwJjj3nlHORIm5t6ZUQly3Q"/>
+</div>
+<!-- Text Label -->
+<div class="w-full text-center py-1 bg-primary text-on-primary rounded-DEFAULT">
+<span class="font-label-lg text-label-lg font-bold tracking-wide">Le pain</span>
+</div>
+</div>
+<!-- Option B: La Pomme -->
+<div aria-checked="false" class="choice-card group relative bg-surface-container-lowest rounded-lg p-2.5 shadow-[0_4px_0_#c3c6d7] flex flex-col items-center cursor-pointer transition-all active:translate-y-1 active:shadow-[0_1px_0_#c3c6d7]" data-correct="false" role="radio" tabindex="0">
+<div class="absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="font-label-md text-label-md font-bold">B</span>
+</div>
+<button aria-label="Écouter le mot pomme" class="speaker-opt-btn absolute top-2 right-2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface-variant shadow-md flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+<div class="w-full h-28 rounded-DEFAULT overflow-hidden bg-surface-container mb-2">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Two crisp, shiny red French apples resting on a rustic market burlap cloth with morning water drops, realistic lighting, vibrant red and deep leaf green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdR-xlx_LUDBOHOx_i6J9PN3npNBG-e3m-GraipNKroS6XaQXUQXv68rWvpsaz4SWkAElhaZgeWwaLAfDfdhhps4NyTIVRgPhLRJmh-CCE0IuX81YkMB8uanCB6Oi0LeF5zAWutTBlcBtg7v6-S1VmQqS1jVVYfrZsAYlgIvYwSZ6jcoMXMN0I4OpU17zJmX8J70ia5PNatHskUS2gIsZveOBfhdqmGxs17SpGo99qFr5nRehIeVVMYQ"/>
+</div>
+<div class="w-full text-center py-1 bg-surface-container-low text-on-surface rounded-DEFAULT">
+<span class="font-label-lg text-label-lg font-bold tracking-wide">La pomme</span>
+</div>
+</div>
+<!-- Option C: Le Café -->
+<div aria-checked="false" class="choice-card group relative bg-surface-container-lowest rounded-lg p-2.5 shadow-[0_4px_0_#c3c6d7] flex flex-col items-center cursor-pointer transition-all active:translate-y-1 active:shadow-[0_1px_0_#c3c6d7]" data-correct="false" role="radio" tabindex="0">
+<div class="absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="font-label-md text-label-md font-bold">C</span>
+</div>
+<button aria-label="Écouter le mot café" class="speaker-opt-btn absolute top-2 right-2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface-variant shadow-md flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+<div class="w-full h-28 rounded-DEFAULT overflow-hidden bg-surface-container mb-2">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A warm ceramic white cup of freshly brewed French roast coffee on a cafe saucer with gentle steam wafting up, warm brown tones and clean composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZJ-T-FHDNFLYYhqYvOr2ZnoFLFjB1K3sWnCWdh2CHEGOmAksrcMB_dYq2AyXcRK65QihGMq4gVCbvQm-i-aQVxJ0J1R0XDfbdNj4ezl0TQf7UxOawBsv7if4ZmisFP7PjtUmIqtamsNHFh6K3vEmHX02mLrmYKA61WzK-fBjIo9q7orhcaNkWp5G-rbDEr43xoKhuhCUCM0NCovV7hZj37NWsI1R3K5hwpUOfJmSYpuM0zCMYb4Z6qA"/>
+</div>
+<div class="w-full text-center py-1 bg-surface-container-low text-on-surface rounded-DEFAULT">
+<span class="font-label-lg text-label-lg font-bold tracking-wide">Le café</span>
+</div>
+</div>
+<!-- Option D: Le Lait -->
+<div aria-checked="false" class="choice-card group relative bg-surface-container-lowest rounded-lg p-2.5 shadow-[0_4px_0_#c3c6d7] flex flex-col items-center cursor-pointer transition-all active:translate-y-1 active:shadow-[0_1px_0_#c3c6d7]" data-correct="false" role="radio" tabindex="0">
+<div class="absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="font-label-md text-label-md font-bold">D</span>
+</div>
+<button aria-label="Écouter le mot lait" class="speaker-opt-btn absolute top-2 right-2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface-variant shadow-md flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+<div class="w-full h-28 rounded-DEFAULT overflow-hidden bg-surface-container mb-2">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A traditional glass bottle of fresh farm whole milk with a blue cap and condensation drops next to a glass of pure white milk on a bright kitchen table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZqv4GKTc9e7Goj5X747DjlsbTAaeMrTmMTXWuZ6jAWgxMzHFf2NWq0f2ysmPCe_u3je8ATlBOJfKX1u2G3wMzwnvM-Jn2io5qTb1Y6HOPRcauXNnjsDMhdgLoLHMvku-aKeePSL9HrCogiEvD5o80ECBYZYy34_c8_NFWBd2reaYDcdCYwCSgMeVEyrFNpbIuoaJ5RaeHkH0Ym-YJ0Tjk1yNPcy44RFpDOOcRUPWLwxMpbhqlNMmvCA"/>
+</div>
+<div class="w-full text-center py-1 bg-surface-container-low text-on-surface rounded-DEFAULT">
+<span class="font-label-lg text-label-lg font-bold tracking-wide">Le lait</span>
+</div>
+</div>
+</div>
+<!-- Real-world Signage Tip Box (Empowerment Insight) -->
+<div class="w-full bg-surface-container rounded-lg p-space-sm mb-space-md flex items-start gap-space-sm shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">lightbulb</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Astuce du quotidien</span>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-snug">
+        En ville, cherche le mot <strong class="text-primary font-bold">« PAIN »</strong> écrit en grand sur l'enseigne de la boulangerie pour trouver ta baguette !
+      </p>
+</div>
+</div>
+<!-- Primary Tactile Bottom Action Bar -->
+<div class="w-full flex flex-col items-center gap-2">
+<!-- Non-verbal Prompt Hint -->
+<div class="flex items-center gap-1.5 text-secondary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Image sélectionnée prête !</span>
+</div>
+<!-- Giant Reassuring Primary Action -->
+<button class="w-full h-16 rounded-full bg-secondary text-on-secondary flex items-center justify-center gap-space-xs font-label-lg text-label-lg font-bold shadow-[0_5px_0_#005236] active:translate-y-1 active:shadow-[0_2px_0_#005236] transition-all cursor-pointer focus:outline-none" id="validate-btn" type="button">
+<span class="material-symbols-outlined text-[32px] font-bold" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Valider ma réponse</span>
+</button>
+</div>
+</div>
+<script>
+  // Interactive Speech synthesis simulation & Card Selection
+  (function() {
+    const cards = document.querySelectorAll('.choice-card');
+    const validateBtn = document.getElementById('validate-btn');
+    const mainAudioBtn = document.getElementById('main-audio-btn');
+    const slowAudioBtn = document.getElementById('slow-audio-btn');
+
+    function speakText(text, rate = 0.9) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'fr-FR';
+        utterance.rate = rate;
+        utterance.pitch = 1.0;
+        window.speechSynthesis.speak(utterance);
+      }
+    }
+
+    if (mainAudioBtn) {
+      mainAudioBtn.addEventListener('click', () => {
+        speakText('Le pain', 0.85);
+      });
+    }
+
+    if (slowAudioBtn) {
+      slowAudioBtn.addEventListener('click', () => {
+        speakText('Le... pain.', 0.5);
+      });
+    }
+
+    cards.forEach(card => {
+      // Sound mini buttons inside cards
+      const speakerBtn = card.querySelector('.speaker-opt-btn');
+      const labelText = card.querySelector('span.tracking-wide')?.textContent || '';
+
+      if (speakerBtn) {
+        speakerBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          speakText(labelText, 0.85);
+        });
+      }
+
+      // Selection handling
+      card.addEventListener('click', () => {
+        cards.forEach(c => {
+          c.setAttribute('aria-checked', 'false');
+          c.classList.remove('shadow-[0_5px_0_#004ac6]', 'bg-primary-fixed/20');
+          c.classList.add('shadow-[0_4px_0_#c3c6d7]');
+          const badge = c.querySelector('.absolute.top-2.left-2');
+          if (badge) {
+            badge.className = 'absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center';
+            const letter = c.dataset.correct === 'true' ? 'A' : (c === cards[1] ? 'B' : (c === cards[2] ? 'C' : 'D'));
+            badge.innerHTML = `<span class="font-label-md text-label-md font-bold">${letter}</span>`;
+          }
+          const textBar = c.querySelector('.py-1');
+          if (textBar) {
+            textBar.className = 'w-full text-center py-1 bg-surface-container-low text-on-surface rounded-DEFAULT';
+          }
+        });
+
+        // Set active card
+        card.setAttribute('aria-checked', 'true');
+        card.classList.remove('shadow-[0_4px_0_#c3c6d7]');
+        card.classList.add('shadow-[0_5px_0_#004ac6]', 'bg-primary-fixed/20');
+        
+        const badge = card.querySelector('.absolute.top-2.left-2');
+        if (badge) {
+          badge.className = 'absolute top-2 left-2 z-10 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md';
+          badge.innerHTML = '<span class="material-symbols-outlined text-[20px] font-bold">done</span>';
+        }
+
+        const textBar = card.querySelector('.py-1');
+        if (textBar) {
+          textBar.className = 'w-full text-center py-1 bg-primary text-on-primary rounded-DEFAULT';
+        }
+
+        speakText(labelText, 0.9);
+      });
+    });
+
+    if (validateBtn) {
+      validateBtn.addEventListener('click', () => {
+        const selected = document.querySelector('.choice-card[aria-checked="true"]');
+        if (selected && selected.dataset.correct === 'true') {
+          speakText('Bravo ! C\'est très bien ! Le pain !', 0.9);
+          validateBtn.classList.remove('bg-secondary');
+          validateBtn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+        } else {
+          speakText('Écoute encore une fois.', 0.85);
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(19,27,46,0.06)]" data-active-classes="bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8]"><div class="flex justify-around items-center h-24 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="accueil" href="#"><span class="material-symbols-outlined text-[32px]">cottage</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Accueil</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="ecrire" href="#"><span class="material-symbols-outlined text-[32px]">draw</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Écrire</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl transition-all bg-primary-container text-on-primary-container shadow-[0_4px_0_#003ea8]" data-path="lire" href="#"><span class="material-symbols-outlined text-[32px]">menu_book</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Lire</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-[68px] px-2 rounded-xl text-on-surface-variant transition-all" data-path="parler" href="#"><span class="material-symbols-outlined text-[32px]">record_voice_over</span><span class="font-label-md text-label-md font-semibold tracking-tight mt-0.5">Parler</span></a></div></nav></body></html>
